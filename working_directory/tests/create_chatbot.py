@@ -1,8 +1,9 @@
+import os
 import requests
 
 # Substitua com os seus valores
-TOKEN = "8234219492:AAHVC017yPEjHpee-1__zgfO-YaMSLtJYuY"
-CHAT_ID = "6915648186"
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
 
 def send_telegram_alert(message="🎈 Balão detectado!"):
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"

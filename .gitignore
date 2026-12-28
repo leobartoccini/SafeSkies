@@ -1,0 +1,9 @@
+# Keys and local settings
+credentials.json
+token.pickle
+.env
+
+# System files
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
