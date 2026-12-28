@@ -4,7 +4,7 @@
 
 > **Em português:** o SafeSkies usa câmeras e inteligência artificial para detectar balões não tripulados, seguir o balão e calcular sua posição. O objetivo é avisar parques e aeroportos antes que um balão cause um incêndio ou um acidente.
 
-[Project page, video and poster (FEBRACE 2026)](https://virtual.febrace.org.br/2026/EXA/10062/)
+[Project board, presentation and video (Regeneron ISEF 2026)](https://isef.net/project/225628)
 
 ## Why
 
