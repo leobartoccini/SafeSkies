@@ -48,14 +48,24 @@ Other results:
 | `video_inference/` | Detection on recorded videos and on a live camera |
 | `relevant_parameters_calculation/` | Triangulation equations |
 | `initial_prototype/` | First tracking prototype (Python and Arduino) |
-| `working_directory/` | Current model weights, two-camera tracking code, alerts and experiments |
+| `working_directory/` | Current model weights, two-camera tracking code, alerts, Jetson code and experiments |
+| `detection_tests/` | Tests of the current model on photos and videos, with and without SAHI |
+| `servo_triangulation_test_code.ipynb` | Tracking and triangulation together, with angle corrections for each camera |
+| `triangulation_code.py` | Triangulation as a standalone script |
 | `Research Report - *.pdf` | Research report on the first model, in English and Portuguese |
 
 The tracking notebooks follow a ball by default, because that is the target used in the lab. To track balloons, load `best.pt` and change `DESIRED_CLASSES` to `["balloon"]`.
 
 Telegram alerts read the bot token and chat ID from the environment variables `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. Google Drive uploads need your own `credentials.json`.
 
-The code for the second prototype (NVIDIA Jetson Orin Nano and two IMX477 cameras) is not in this repository yet.
+### Second prototype (NVIDIA Jetson Orin Nano and two IMX477 cameras)
+
+The code is in `working_directory/` and is still being tested:
+
+- `testing-jetson-code.ipynb`: detection, tracking, triangulation and alerts with both cameras. Run all cells, then call `main()`.
+- `yolo-basic-jetson-code.py`: checks both cameras with a YOLO model.
+- `arduino-basic-jetson-code.py`: checks that the Jetson can move the servos through the Arduino.
+- `safeskies_jetson.py`: checks one servo connected directly to the Jetson.
 
 ## Status and next steps
 
